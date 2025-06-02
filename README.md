@@ -23,7 +23,7 @@ Make sure you have the following installed:
 - Use GitHub's **"Use this template"** button or clone the repository using the following command:
 
 ```bash
-git clone https://github.com/subho-1011/express-app-with-ts.git <your-project-name>
+git clone https://github.com/subhajitpramanik007/express-app-with-ts.git <your-project-name>
 ```
 
 #### 2. Rename the `package.json`:
